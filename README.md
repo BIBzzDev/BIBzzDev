@@ -2,40 +2,61 @@
 
 **Web & App Developer**
 
-Lifelong learner passionate about building modern web applications and exploring new technologies.
-
-### Tech Stack
-
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white)
-![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-
-### Tools
-
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![Windows](https://img.shields.io/badge/Windows_11-0078D4?style=flat-square&logo=windows11&logoColor=white)
-
-### About
-
-- Currently exploring Web Development, Backend Development, and UI/UX Design.
-- Interested in building web applications and mobile apps.
-- Always learning, building, and improving.
-
-### Connect
-
-- **Website:** [BIBzz](https://bibzz.wuaze.com/)
-- **Email:** [muhammadlabib895@gmail.com](mailto:muhammadlabib895@gmail.com)
-- **TikTok:** [@yooleejin9](https://www.tiktok.com/@yooleejin9)
-- **WhatsApp:** [Contact Me](https://wa.me/628381882551)
+Building digital experiences through code, creativity, and continuous learning.
 
 ---
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=muhammadlabib&style=flat-square&color=6e7681&label=Profile+Views" />
-</p>
+### Tech Stack
+
+**Frontend**
+
+
+
+\
+
+
+**Backend**
+
+
+
+\
+
+
+### Tools & Environment
+
+
+
+\
+
+
+### About Me
+
+- Interested in Web Development, Backend Development, and UI/UX Design.
+- Exploring modern technologies and application development.
+- Interested in experimenting with game development.
+- Always learning, building, and improving.
+
+### GitHub Statistics
+
+\<p align="center">
+&#x20; \<img height="165" src="[https://github-readme-stats.vercel.app/api?username=BIBzzDev&show_icons=true&hide_border=true&theme=transparent&rank_icon=github](https://github-readme-stats.vercel.app/api?username=BIBzzDev\&show_icons=true\&hide_border=true\&theme=transparent\&rank_icon=github)" alt="GitHub Stats" />
+&#x20; \<img height="165" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=BIBzzDev&layout=compact&hide_border=true&theme=transparent](https://github-readme-stats.vercel.app/api/top-langs/?username=BIBzzDev\&layout=compact\&hide_border=true\&theme=transparent)" alt="Top Languages" />
+\</p>
+
+\<p align="center">
+&#x20; \<img src="[https://github-readme-streak-stats.herokuapp.com/?user=BIBzzDev&theme=transparent&hide_border=true](https://github-readme-streak-stats.herokuapp.com/?user=BIBzzDev\&theme=transparent\&hide_border=true)" alt="GitHub Streak" />
+\</p>
+
+### Connect
+
+\<p align="left">   \<a href="[https://wa.me/628381882551](https://wa.me/628381882551)">     \<img src="[https://cdn.simpleicons.org/whatsapp/25D366](https://cdn.simpleicons.org/whatsapp/25D366)" width="25" alt="WhatsApp" />   \</a>   \&nbsp;\&nbsp;\&nbsp;   \<a href="[https://www.instagram.com/YOUR_INSTAGRAM_USERNAME/](https://www.instagram.com/YOUR_INSTAGRAM_USERNAME/)">     \<img src="[https://cdn.simpleicons.org/instagram/E4405F](https://cdn.simpleicons.org/instagram/E4405F)" width="25" alt="Instagram" />   \</a>   \&nbsp;\&nbsp;\&nbsp;   \<a href="mailto\:muhammadlabib895\@gmail.com">     \<img src="[https://cdn.simpleicons.org/gmail/EA4335](https://cdn.simpleicons.org/gmail/EA4335)" width="25" alt="Gmail" />   \</a> \</p>
+
+---
+
+\<p align="center">
+&#x20; \<img src="[https://komarev.com/ghpvc/?username=BIBzzDev&style=flat-square&color=6e7681&label=Profile+Views](https://komarev.com/ghpvc/?username=BIBzzDev\&style=flat-square\&color=6e7681\&label=Profile+Views)" alt="Profile Views" />
+\</p>
+
+\<p align="center">
+&#x20; \<sub>Designed with simplicity. Built with passion.\</sub>
+\</p>
