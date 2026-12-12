@@ -27,10 +27,6 @@ Lifelong learner passionate about building modern web applications and exploring
 - Interested in building web applications and mobile apps.
 - Always learning, building, and improving.
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=muhammadlabib&style=flat-square&color=6e7681&label=Profile+Views" />
-</p>
-
 ### Let's Connect
 
 <p align="left">
@@ -45,6 +41,10 @@ Lifelong learner passionate about building modern web applications and exploring
   <a href="mailto:muhammadlabib895@gmail.com">
     <img src="https://cdn.simpleicons.org/gmail/EA4335" width="23" alt="Gmail" />
   </a>
+</p>
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=muhammadlabib&style=flat-square&color=6e7681&label=Profile+Views" />
 </p>
 
 ---
