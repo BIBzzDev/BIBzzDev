@@ -47,11 +47,3 @@ Lifelong learner passionate about building modern web applications and exploring
 </p>
 
 ---
-
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=BIBzzDev&style=flat-square&color=808080&label=PROFILE+VIEWS" alt="Profile Views" />
-</p>
-
-<p align="center">
-  <sub>Keep learning. Keep building.</sub>
-</p>
