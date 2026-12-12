@@ -1,31 +1,37 @@
-# <summary><strong>Hi there :wave:, I'm Muhammad Labib!</strong></summary>
-Lifelong Learner, currently working as a web and app developer.
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=muhammadlabib&label=Profile%20views&color=0e75b6&style=flat" alt="muhammadlabib" />
-</p>
+# Muhammad Labib
 
-### <summary><strong>Tools:</strong>
-</summary>
-<p>
-    <img src="https://img.shields.io/badge/Text%20Editor-VS%20Code-blue?&logo=visualstudiocode&logoColor=white" />
-    <img src="https://img.shields.io/badge/Version%20Control-Git-blue?&logo=git&logoColor=white" />
-    <img src="https://img.shields.io/badge/Framework-Laravel-blue?&logo=laravel&logoColor=white" />
-    <img src="https://img.shields.io/badge/Language-PHP-blue?&logo=php&logoColor=white" />
-    <img src="https://img.shields.io/badge/Language-JavaScript-blue?&logo=javascript&logoColor=white" />
-    <img src="https://img.shields.io/badge/Language-Python-blue?&logo=python&logoColor=white" />
-    <img src="https://img.shields.io/badge/OS-Windows%2011-blue?&logo=windows&logoColor=white" />
-</p>
-### <summary><strong>About Me:</strong></summary>
-- :keyboard: I’m currently learning Web Development, focusing on backend and UI/UX design.
-- :speech_balloon: Ask me anything about programming, web, or mobile apps!
-- :mailbox: How to reach me: [Email me!](mailto:muhammadlabib895@gmail.com)
-- :cloud: Pronouns: He/Him.
-- :game_die: I love coding and experimenting with new tech!
-- 🌐 Check out my website: [BIBzz](https://bibzz.wuaze.com/)
+**Web & App Developer**
 
-### <summary><strong>Let's connect!</strong></summary>
-<a href="https://www.tiktok.com/@yooleejin9">
-  <img align="left" alt="Muhammad Labib's TikTok" width="20px" src="https://simpleicons.now.sh/tiktok/495f7e" />
-</a>
-<a href="https://wa.me/08381882551">
-  <img align="left" alt="Muhammad Labib's WhatsApp" width="20px" src="https://simpleicons.now.sh/whatsapp/495f7e" />
-</a>
+Lifelong learner passionate about building modern web applications and exploring new technologies.
+
+### Tech Stack
+
+![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white)
+
+### Tools
+
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![Windows](https://img.shields.io/badge/Windows_11-0078D4?style=flat-square&logo=windows11&logoColor=white)
+
+### About
+
+- Currently learning Web Development, Backend Development, and UI/UX Design.
+- Interested in web applications, mobile apps, and emerging technologies.
+- Always learning, building, and improving.
+
+### Connect
+
+- **Website:** [BIBzz](https://bibzz.wuaze.com/)
+- **Email:** [muhammadlabib895@gmail.com](mailto:muhammadlabib895@gmail.com)
+- **TikTok:** [@yooleejin9](https://www.tiktok.com/@yooleejin9)
+- **WhatsApp:** [Contact Me](https://wa.me/628381882551)
+
+---
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=muhammadlabib&style=flat-square&color=6e7681&label=Profile+Views" />
+</p>
