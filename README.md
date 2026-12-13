@@ -32,7 +32,7 @@ Building digital experiences through clean code, thoughtful design, and modern t
     <img src="https://cdn.simpleicons.org/whatsapp/25D366" width="25" alt="WhatsApp" />
   </a>
   &nbsp;&nbsp;
-  <a href="https://www.instagram.com/yooleejin9/">
+  <a href="https://www.instagram.com/bibzz_0/">
     <img src="https://cdn.simpleicons.org/instagram/E4405F" width="25" alt="Instagram" />
   </a>
   &nbsp;&nbsp;
