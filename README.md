@@ -2,30 +2,30 @@
 
 **Web & App Developer**
 
-Building digital experiences through clean code, thoughtful design, and modern technologies.
+Membangun pengalaman digital melalui kode yang bersih, desain yang matang, dan pemanfaatan teknologi modern.
 
 ---
 
-### `01` — Tech Stack
+### `01` — Teknologi yang Digunakan
 
 <p align="left">
   <img src="https://skillicons.dev/icons?i=react,nextjs,nodejs,typescript,javascript,php,laravel,python&theme=dark" alt="Tech Stack" />
 </p>
 
-### `02` — Tools & Environment
+### `02` — Tools & Lingkungan Pengembangan
 
 <p align="left">
   <img src="https://skillicons.dev/icons?i=vscode,git,github,windows&theme=dark" alt="Tools and Environment" />
 </p>
 
-### `03` — About Me
+### `03` — Tentang Saya
 
-- Exploring modern Web Development and Backend Engineering.
-- Interested in building scalable web applications and mobile experiences.
-- Passionate about UI/UX, clean architecture, and technology.
-- Continuously learning, experimenting, and creating.
+- Sedang mendalami pengembangan Web Modern dan Backend Development.
+- Tertarik membangun aplikasi web yang skalabel dan aplikasi mobile.
+- Memiliki ketertarikan pada UI/UX Design, arsitektur kode yang bersih, dan teknologi.
+- Terus belajar, bereksperimen, dan mengembangkan kemampuan melalui berbagai proyek.
 
-### `04` — Connect With Me
+### `04` — Hubungi Saya
 
 <p align="left">
   <a href="https://wa.me/628381882551">
@@ -52,5 +52,5 @@ Building digital experiences through clean code, thoughtful design, and modern t
 </p>
 
 <p align="center">
-  <sub>Designed & built with passion by Muhammad Labib</sub>
+  <sub>Dirancang dan dikembangkan dengan penuh dedikasi oleh Muhammad Labib</sub>
 </p>
